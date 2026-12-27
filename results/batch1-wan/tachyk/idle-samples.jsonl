@@ -1,0 +1,3 @@
+{"ts": 1798308163.8367884, "cp_rss_mb": 69.15, "cp_cpu_pct": 1.2, "node_mem_used_mb": 2504.2, "procs": {"tachyk-serve": {"rss_mb": 69.15, "cpu_pct": 1.2}}}
+{"ts": 1798308167.357463, "cp_rss_mb": 69.15, "cp_cpu_pct": 0.9, "node_mem_used_mb": 2476.1, "procs": {"tachyk-serve": {"rss_mb": 69.15, "cpu_pct": 0.9}}}
+{"ts": 1798308170.859682, "cp_rss_mb": 69.09, "cp_cpu_pct": 0.8, "node_mem_used_mb": 2518.9, "procs": {"tachyk-serve": {"rss_mb": 69.09, "cpu_pct": 0.8}}}

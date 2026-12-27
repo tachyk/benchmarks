@@ -1,0 +1,7 @@
+{
+  "stack": "microk8s",
+  "distro_version": "MicroK8s MicroK8s v1.37.4 revision 9767",
+  "datastore": "Dqlite (k8s-dqlite HA SQLite, default)",
+  "cni": "Calico (MicroK8s default)",
+  "api_port": 16443
+}

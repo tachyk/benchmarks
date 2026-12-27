@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 48.490,
+  "nodes_ready_s": 76.403,
+  "note": "apply-config + bootstrap to 1 Ready node; image flash is outside the timer"
+}

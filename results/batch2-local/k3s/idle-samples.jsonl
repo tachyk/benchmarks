@@ -1,0 +1,3 @@
+{"ts": 1798328273.6292744, "cp_rss_mb": 693.16, "cp_cpu_pct": 131.0, "node_mem_used_mb": 3199.2, "procs": {"k3s-server": {"rss_mb": 693.16, "cpu_pct": 131.0}}}
+{"ts": 1798328277.1434736, "cp_rss_mb": 698.85, "cp_cpu_pct": 127.0, "node_mem_used_mb": 3230.8, "procs": {"k3s-server": {"rss_mb": 698.85, "cpu_pct": 127.0}}}
+{"ts": 1798328280.679935, "cp_rss_mb": 709.79, "cp_cpu_pct": 120.0, "node_mem_used_mb": 3207.1, "procs": {"k3s-server": {"rss_mb": 709.79, "cpu_pct": 120.0}}}

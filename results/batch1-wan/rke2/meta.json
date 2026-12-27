@@ -1,0 +1,7 @@
+{
+  "stack": "rke2",
+  "distro_version": "rke2 version v1.37.4+rke2r1 (d541d07b1bde3a3191a4d1241263deb397765c4c)",
+  "datastore": "etcd (static pod, local disk)",
+  "cni": "Canal (Calico + Flannel, RKE2 default)",
+  "api_port": 6443
+}

@@ -1,0 +1,8 @@
+{
+  "stack": "minikube",
+  "category": "dev",
+  "distro_version": "Minikube v1.39.0",
+  "datastore": "etcd (kubeadm inside minikube Docker container)",
+  "cni": "kindnet (Minikube Docker default)",
+  "api_port": 6443
+}

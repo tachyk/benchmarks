@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 55.575,
+  "nodes_ready_s": 57.796,
+  "note": "kind create cluster --wait 5m (Docker)"
+}

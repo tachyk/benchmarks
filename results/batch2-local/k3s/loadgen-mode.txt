@@ -1,0 +1,4 @@
+load_generator=on-server
+loadbench_target=https://127.0.0.1:6443
+loadbench_sha256=88275ea4dd6e184059958f8974ca4999da7acad1307183c6529141d21bbb9d22
+wan_rtt_included=no

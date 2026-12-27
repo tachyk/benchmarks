@@ -1,0 +1,7 @@
+{
+  "stack": "k3s",
+  "distro_version": "k3s version v1.37.4+k3s1 (75430119)",
+  "datastore": "SQLite (embedded via Kine, default)",
+  "cni": "Flannel (k3s embedded default)",
+  "api_port": 6443
+}

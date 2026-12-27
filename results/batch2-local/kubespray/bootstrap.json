@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 423.188,
+  "nodes_ready_s": 425.067,
+  "note": "ansible-playbook cluster.yml (includes containerd, etcd, kubeadm, Calico)"
+}

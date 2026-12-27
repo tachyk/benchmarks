@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 125.168,
+  "nodes_ready_s": 166.470,
+  "note": "kk create cluster (includes containerd, etcd, kubeadm, Calico)"
+}

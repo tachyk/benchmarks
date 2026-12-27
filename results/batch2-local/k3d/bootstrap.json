@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 30.134,
+  "nodes_ready_s": 32.178,
+  "note": "k3d cluster create --wait (k3s in Docker)"
+}

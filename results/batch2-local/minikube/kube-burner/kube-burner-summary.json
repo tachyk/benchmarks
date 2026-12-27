@@ -1,0 +1,332 @@
+{
+  "tool": "kube-burner",
+  "kubeBurnerVersion": "2.9.0",
+  "stack": "minikube",
+  "mode": "local",
+  "workloads": {
+    "node-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 20.52,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "Ready": {
+              "P50": 9000,
+              "P95": 10000,
+              "P99": 10000,
+              "avg": 8850,
+              "max": 10000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 6000,
+              "P95": 7000,
+              "P99": 7000,
+              "avg": 5775,
+              "max": 7000
+            },
+            "ContainersStarted": {
+              "P50": 9595,
+              "P95": 10402,
+              "P99": 10402,
+              "avg": 9288,
+              "max": 10402
+            },
+            "PodScheduled": {
+              "P50": 0,
+              "P95": 0,
+              "P99": 0,
+              "avg": 0,
+              "max": 0
+            },
+            "ContainersReady": {
+              "P50": 9000,
+              "P95": 10000,
+              "P99": 10000,
+              "avg": 8850,
+              "max": 10000
+            },
+            "Initialized": {
+              "P50": 1000,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 787,
+              "max": 1000
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 10,
+              "elapsedSecondsPrecise": 10.416,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-node-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 20.59,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "PodReadyToStartContainers": {
+              "P50": 6000,
+              "P95": 6000,
+              "P99": 6000,
+              "avg": 5275,
+              "max": 6000
+            },
+            "ContainersStarted": {
+              "P50": 8429,
+              "P95": 9125,
+              "P99": 9125,
+              "avg": 8155,
+              "max": 9125
+            },
+            "PodScheduled": {
+              "P50": 0,
+              "P95": 0,
+              "P99": 0,
+              "avg": 0,
+              "max": 0
+            },
+            "ContainersReady": {
+              "P50": 8000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 7812,
+              "max": 9000
+            },
+            "Initialized": {
+              "P50": 0,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 375,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 8000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 7812,
+              "max": 9000
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 10,
+              "elapsedSecondsPrecise": 10.483,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-node-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 20.56,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "ContainersReady": {
+              "P50": 7000,
+              "P95": 8000,
+              "P99": 8000,
+              "avg": 6825,
+              "max": 8000
+            },
+            "Initialized": {
+              "P50": 0,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 262,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 7000,
+              "P95": 8000,
+              "P99": 8000,
+              "avg": 6825,
+              "max": 8000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 4000,
+              "P95": 6000,
+              "P99": 6000,
+              "avg": 4425,
+              "max": 6000
+            },
+            "ContainersStarted": {
+              "P50": 7429,
+              "P95": 8091,
+              "P99": 8092,
+              "avg": 7262,
+              "max": 8092
+            },
+            "PodScheduled": {
+              "P50": 0,
+              "P95": 0,
+              "P99": 0,
+              "avg": 0,
+              "max": 0
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 10,
+              "elapsedSecondsPrecise": 10.455,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-node-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {
+          "PodScheduled": {
+            "P50": 0,
+            "P95": 0,
+            "P99": 0,
+            "avg": 0,
+            "max": 0
+          },
+          "Initialized": {
+            "P50": 0,
+            "P95": 1000,
+            "P99": 1000,
+            "avg": 375,
+            "max": 1000
+          },
+          "ContainersReady": {
+            "P50": 8000,
+            "P95": 9000,
+            "P99": 9000,
+            "avg": 7812,
+            "max": 9000
+          },
+          "Ready": {
+            "P50": 8000,
+            "P95": 9000,
+            "P99": 9000,
+            "avg": 7812,
+            "max": 9000
+          }
+        },
+        "jobElapsedSeconds": {
+          "node-density": 10.46
+        },
+        "wallSeconds": 20.56
+      },
+      "failedIterations": 0
+    },
+    "api-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 12.87,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 0.954,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-api-density-1"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.306,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-api-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 9.65,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 0.656,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-api-density-2"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.375,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-api-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 11.08,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 1.037,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-api-density-3"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.3,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "minikube-api-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {},
+        "jobElapsedSeconds": {
+          "api-density": 0.95,
+          "api-density-delete": 0.31
+        },
+        "wallSeconds": 11.08
+      },
+      "failedIterations": 0
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "tool": "kube-burner",
+  "kubeBurnerVersion": "2.9.0",
+  "stack": "k3s",
+  "mode": "local",
+  "workloads": {
+    "node-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 18.3,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "ContainersReady": {
+              "P50": 8000,
+              "P95": 8000,
+              "P99": 8000,
+              "avg": 7500,
+              "max": 8000
+            },
+            "Initialized": {
+              "P50": 1000,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 550,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 8000,
+              "P95": 8000,
+              "P99": 8000,
+              "avg": 7500,
+              "max": 8000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 6000,
+              "P95": 6000,
+              "P99": 6000,
+              "avg": 5225,
+              "max": 6000
+            },
+            "ContainersStarted": {
+              "P50": 8129,
+              "P95": 8636,
+              "P99": 8667,
+              "avg": 7900,
+              "max": 8675
+            },
+            "PodScheduled": {
+              "P50": 924,
+              "P95": 1446,
+              "P99": 1568,
+              "avg": 998,
+              "max": 1572
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 10,
+              "elapsedSecondsPrecise": 10.2,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-node-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 20.59,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "PodScheduled": {
+              "P50": 764,
+              "P95": 1149,
+              "P99": 1302,
+              "avg": 811,
+              "max": 1356
+            },
+            "ContainersReady": {
+              "P50": 8000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 7800,
+              "max": 9000
+            },
+            "Initialized": {
+              "P50": 0,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 337,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 8000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 7800,
+              "max": 9000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 6000,
+              "P95": 7000,
+              "P99": 7500,
+              "avg": 5375,
+              "max": 8000
+            },
+            "ContainersStarted": {
+              "P50": 8838,
+              "P95": 9576,
+              "P99": 9583,
+              "avg": 8308,
+              "max": 9591
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 12,
+              "elapsedSecondsPrecise": 12.481,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-node-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 20.71,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "ContainersStarted": {
+              "P50": 9168,
+              "P95": 9673,
+              "P99": 9733,
+              "avg": 8488,
+              "max": 9733
+            },
+            "PodScheduled": {
+              "P50": 776,
+              "P95": 1168,
+              "P99": 1286,
+              "avg": 784,
+              "max": 1299
+            },
+            "ContainersReady": {
+              "P50": 9000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 8025,
+              "max": 9000
+            },
+            "Initialized": {
+              "P50": 0,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 450,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 9000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 8025,
+              "max": 9000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 6000,
+              "P95": 7000,
+              "P99": 7500,
+              "avg": 5350,
+              "max": 8000
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 13,
+              "elapsedSecondsPrecise": 12.612,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-node-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {
+          "PodScheduled": {
+            "P50": 776,
+            "P95": 1168,
+            "P99": 1302,
+            "avg": 811,
+            "max": 1356
+          },
+          "Initialized": {
+            "P50": 0,
+            "P95": 1000,
+            "P99": 1000,
+            "avg": 450,
+            "max": 1000
+          },
+          "ContainersReady": {
+            "P50": 8000,
+            "P95": 9000,
+            "P99": 9000,
+            "avg": 7800,
+            "max": 9000
+          },
+          "Ready": {
+            "P50": 8000,
+            "P95": 9000,
+            "P99": 9000,
+            "avg": 7800,
+            "max": 9000
+          }
+        },
+        "jobElapsedSeconds": {
+          "node-density": 12.48
+        },
+        "wallSeconds": 20.59
+      },
+      "failedIterations": 0
+    },
+    "api-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 17.71,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 0.885,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-api-density-1"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 1.479,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-api-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 17.93,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 2,
+              "elapsedSecondsPrecise": 1.738,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-api-density-2"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 2,
+              "elapsedSecondsPrecise": 1.794,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-api-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 17.96,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 2,
+              "elapsedSecondsPrecise": 1.687,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-api-density-3"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 2,
+              "elapsedSecondsPrecise": 1.843,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "k3s-api-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {},
+        "jobElapsedSeconds": {
+          "api-density": 1.69,
+          "api-density-delete": 1.79
+        },
+        "wallSeconds": 17.93
+      },
+      "failedIterations": 0
+    }
+  }
+}

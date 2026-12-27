@@ -1,0 +1,174 @@
+{
+  "tool": "kube-burner",
+  "kubeBurnerVersion": "2.9.0",
+  "stack": "tachyk",
+  "mode": "local",
+  "workloads": {
+    "node-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 1.41,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 1.33,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-node-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 3.38,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 3,
+              "elapsedSecondsPrecise": 3.313,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-node-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 3.4,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 3,
+              "elapsedSecondsPrecise": 3.32,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-node-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {},
+        "jobElapsedSeconds": {
+          "node-density": 3.31
+        },
+        "wallSeconds": 3.38
+      },
+      "failedIterations": 0
+    },
+    "api-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 0.28,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.086,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-api-density-1"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.065,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-api-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 0.31,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.096,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-api-density-2"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.082,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-api-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 0.34,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.106,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-api-density-3"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.093,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "tachyk-api-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {},
+        "jobElapsedSeconds": {
+          "api-density": 0.1,
+          "api-density-delete": 0.08
+        },
+        "wallSeconds": 0.31
+      },
+      "failedIterations": 0
+    }
+  }
+}

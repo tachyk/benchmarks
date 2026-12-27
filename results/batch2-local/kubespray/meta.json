@@ -1,0 +1,8 @@
+{
+  "stack": "kubespray",
+  "category": "production",
+  "distro_version": "Kubespray v2.32.0",
+  "datastore": "etcd (host systemd, Kubespray default)",
+  "cni": "Calico (Kubespray default)",
+  "api_port": 6443
+}

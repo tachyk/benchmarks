@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 7.941,
+  "nodes_ready_s": 42.0,
+  "note": "reconstructed from server logs: bootstrap started 19:53:31 CET, kube-apiserver Serving securely on [::]:6443 at 19:53:38.941 CET, node NodeReady at 19:54:13 CET; the live health check hung because it called kubectl, which k0s does not install"
+}

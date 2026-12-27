@@ -1,0 +1,7 @@
+{
+  "stack": "k0s",
+  "distro_version": "k0s v1.37.4+k0s.0",
+  "datastore": "etcd (k0s managed, local disk)",
+  "cni": "Kube-Router (k0s default)",
+  "api_port": 6443
+}

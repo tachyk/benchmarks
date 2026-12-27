@@ -1,0 +1,3 @@
+{"ts": 1798314852.8632262, "cp_rss_mb": 434.34, "cp_cpu_pct": 20.9, "node_mem_used_mb": 3050.9, "procs": {"k8s-dqlite": {"rss_mb": 71.14, "cpu_pct": 6.0}, "kubelite": {"rss_mb": 363.2, "cpu_pct": 14.9}}}
+{"ts": 1798314856.3751867, "cp_rss_mb": 434.58, "cp_cpu_pct": 20.5, "node_mem_used_mb": 3000.3, "procs": {"k8s-dqlite": {"rss_mb": 71.32, "cpu_pct": 5.9}, "kubelite": {"rss_mb": 363.26, "cpu_pct": 14.6}}}
+{"ts": 1798314859.8915234, "cp_rss_mb": 434.94, "cp_cpu_pct": 20.2, "node_mem_used_mb": 3009.1, "procs": {"k8s-dqlite": {"rss_mb": 71.6, "cpu_pct": 5.8}, "kubelite": {"rss_mb": 363.34, "cpu_pct": 14.4}}}

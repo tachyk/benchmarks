@@ -1,0 +1,179 @@
+{
+  "tool": "clusterloader2",
+  "clusterLoader2Version": "perf-tests master",
+  "clusterLoader2Commit": "ab827c4dd4b2d39cd0686e16b1332227b23ea855",
+  "stack": "minikube",
+  "mode": "local",
+  "iterations": [
+    {
+      "iteration": 1,
+      "exitCode": 1,
+      "wallSeconds": 45.44,
+      "podStartupLatencyMs": {
+        "create_to_run": {
+          "Perc50": 6059.329718,
+          "Perc90": 7063.594977,
+          "Perc99": 7329.224058
+        },
+        "create_to_schedule": {
+          "Perc50": 8.338266,
+          "Perc90": 16.496048,
+          "Perc99": 30.582836
+        },
+        "schedule_to_run": {
+          "Perc50": 6047.079224,
+          "Perc90": 7043.167839,
+          "Perc99": 7321.526367
+        },
+        "run_to_watch": {
+          "Perc50": 0,
+          "Perc90": 0,
+          "Perc99": 0
+        },
+        "schedule_to_watch": {
+          "Perc50": 6047.079224,
+          "Perc90": 7043.167839,
+          "Perc99": 7321.526367
+        },
+        "pod_startup": {
+          "Perc50": 6059.329718,
+          "Perc90": 7063.594977,
+          "Perc99": 7329.224058
+        }
+      },
+      "schedulingThroughputPerSecond": {
+        "perc50": 0,
+        "perc90": 20,
+        "perc99": 42,
+        "max": 42
+      },
+      "errors": [
+        "clusterloader2 exit code 1"
+      ]
+    },
+    {
+      "iteration": 2,
+      "exitCode": 1,
+      "wallSeconds": 45.45,
+      "podStartupLatencyMs": {
+        "pod_startup": {
+          "Perc50": 6293.915884,
+          "Perc90": 6988.07248,
+          "Perc99": 7602.588472
+        },
+        "create_to_run": {
+          "Perc50": 6293.915884,
+          "Perc90": 6988.07248,
+          "Perc99": 7602.588472
+        },
+        "create_to_schedule": {
+          "Perc50": 10.921362,
+          "Perc90": 23.310196,
+          "Perc99": 31.017012
+        },
+        "schedule_to_run": {
+          "Perc50": 6275.503125,
+          "Perc90": 6979.339749,
+          "Perc99": 7595.98481
+        },
+        "run_to_watch": {
+          "Perc50": 0,
+          "Perc90": 0,
+          "Perc99": 0
+        },
+        "schedule_to_watch": {
+          "Perc50": 6275.503125,
+          "Perc90": 6979.339749,
+          "Perc99": 7595.98481
+        }
+      },
+      "schedulingThroughputPerSecond": {
+        "perc50": 0,
+        "perc90": 20,
+        "perc99": 42,
+        "max": 42
+      },
+      "errors": [
+        "clusterloader2 exit code 1"
+      ]
+    },
+    {
+      "iteration": 3,
+      "exitCode": 1,
+      "wallSeconds": 45.46,
+      "podStartupLatencyMs": {
+        "pod_startup": {
+          "Perc50": 6316.103788,
+          "Perc90": 7128.04937,
+          "Perc99": 8116.786531
+        },
+        "create_to_run": {
+          "Perc50": 6316.103788,
+          "Perc90": 7128.04937,
+          "Perc99": 8116.786531
+        },
+        "create_to_schedule": {
+          "Perc50": 8.720985,
+          "Perc90": 18.346111,
+          "Perc99": 33.776252
+        },
+        "schedule_to_run": {
+          "Perc50": 6306.568076,
+          "Perc90": 7120.447483,
+          "Perc99": 8104.381962
+        },
+        "run_to_watch": {
+          "Perc50": 0,
+          "Perc90": 0,
+          "Perc99": 0
+        },
+        "schedule_to_watch": {
+          "Perc50": 6306.568076,
+          "Perc90": 7120.447483,
+          "Perc99": 8104.381962
+        }
+      },
+      "schedulingThroughputPerSecond": {
+        "perc50": 0,
+        "perc90": 19,
+        "perc99": 42,
+        "max": 42
+      },
+      "errors": [
+        "clusterloader2 exit code 1"
+      ]
+    }
+  ],
+  "median": {
+    "podStartupLatencyMs": {
+      "pod_startup": {
+        "Perc50": 6293.92,
+        "Perc90": 7063.59,
+        "Perc99": 7602.59
+      },
+      "schedule_to_watch": {
+        "Perc50": 6275.5,
+        "Perc90": 7043.17,
+        "Perc99": 7595.98
+      },
+      "schedule_to_run": {
+        "Perc50": 6275.5,
+        "Perc90": 7043.17,
+        "Perc99": 7595.98
+      },
+      "run_to_watch": {
+        "Perc50": 0,
+        "Perc90": 0,
+        "Perc99": 0
+      }
+    },
+    "schedulingThroughputPerSecond": {
+      "perc50": 0,
+      "perc90": 20,
+      "perc99": 42,
+      "max": 42
+    },
+    "wallSeconds": 45.45
+  },
+  "failedIterations": 3
+}

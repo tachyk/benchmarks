@@ -1,0 +1,89 @@
+{
+  "stack": "talos",
+  "server": "https://SERVER_PUBLIC_IP:6443",
+  "worker_node": "talos-egn-mfp",
+  "started_at": "2026-12-26T22:37:45Z",
+  "api_read_c16": {
+    "count": 1792,
+    "errors": 0,
+    "duration_s": 10.088,
+    "ops_per_s": 177.64,
+    "min_ms": 86.869,
+    "mean_ms": 88.988,
+    "p50_ms": 88.611,
+    "p95_ms": 91.542,
+    "p99_ms": 92.335,
+    "max_ms": 94.596
+  },
+  "api_read_c64": {
+    "count": 7011,
+    "errors": 0,
+    "duration_s": 10.086,
+    "ops_per_s": 695.14,
+    "min_ms": 85.234,
+    "mean_ms": 91.018,
+    "p50_ms": 90.411,
+    "p95_ms": 95.714,
+    "p99_ms": 101.188,
+    "max_ms": 111.06
+  },
+  "api_list_200_c16": {
+    "count": 1685,
+    "errors": 0,
+    "duration_s": 10.064,
+    "ops_per_s": 167.43,
+    "min_ms": 87.234,
+    "mean_ms": 94.437,
+    "p50_ms": 94.459,
+    "p95_ms": 100.511,
+    "p99_ms": 108.09,
+    "max_ms": 192.376
+  },
+  "api_write_c16": {
+    "count": 1737,
+    "errors": 0,
+    "duration_s": 10.183,
+    "ops_per_s": 170.58,
+    "min_ms": 86.086,
+    "mean_ms": 91.614,
+    "p50_ms": 91.204,
+    "p95_ms": 94.752,
+    "p99_ms": 96.783,
+    "max_ms": 99.788
+  },
+  "api_write_c64": {
+    "count": 6603,
+    "errors": 0,
+    "duration_s": 10.18,
+    "ops_per_s": 648.62,
+    "min_ms": 86.025,
+    "mean_ms": 96.372,
+    "p50_ms": 96.059,
+    "p95_ms": 104.778,
+    "p99_ms": 117.103,
+    "max_ms": 123.683
+  },
+  "watch_fanout": {
+    "watchers": 50,
+    "updates": 500,
+    "expected_events": 25000,
+    "delivered_events": 25000,
+    "errors": 0,
+    "duration_s": 45.585,
+    "events_per_s": 548.42,
+    "min_ms": 86.926,
+    "mean_ms": 91.72,
+    "p50_ms": 91.419,
+    "p95_ms": 92.857,
+    "p99_ms": 93.951,
+    "max_ms": 173.907
+  },
+  "pod_burst": {
+    "target_pods": 80,
+    "all_scheduled_s": 3.101,
+    "all_ready_s": 7.175,
+    "pods_per_s": 11.15,
+    "scale_down_s": 3.949,
+    "final_ready_observed": 80
+  }
+}

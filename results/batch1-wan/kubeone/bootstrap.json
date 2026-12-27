@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 215.106,
+  "nodes_ready_s": 217.538,
+  "note": "kubeone apply includes package install, kubeadm init and Canal"
+}

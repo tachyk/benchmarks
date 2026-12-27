@@ -1,0 +1,37 @@
+stack=talos (no SSH shell; kernel and CPU from talosctl and the Kubernetes node object)
+Client:
+	Tag:         v1.15.0
+	SHA:         b56a020b
+	Built:       
+	Go version:  go1.27.5
+	OS/Arch:     linux/amd64
+Server:
+	NODE:        SERVER_PUBLIC_IP
+	Tag:         v1.15.0
+	SHA:         b56a020b
+	Built:       
+	Go version:  go1.27.5
+	OS/Arch:     linux/amd64
+	Enabled:     RBAC
+NODE             NAMESPACE   TYPE   ID      VERSION   SIZE     READ ONLY   TRANSPORT   ROTATIONAL   WWID                   MODEL              SERIAL
+SERVER_PUBLIC_IP   runtime     Disk   loop0   2         92 MB    true                                                                           
+SERVER_PUBLIC_IP   runtime     Disk   md126   5         1.0 TB   false                                                                          
+SERVER_PUBLIC_IP   runtime     Disk   md127   5         536 MB   false                                                                          
+SERVER_PUBLIC_IP   runtime     Disk   sda     2         1.0 TB   false       sata                     naa.5001b444a75c35fb   WDC PC SA530 SDA   2031E6464310
+SERVER_PUBLIC_IP   runtime     Disk   sdb     2         1.0 TB   false       sata                     naa.5001b444a75c3b96   WDC PC SA530 SDA   2031E6463804
+{"architecture":"amd64","bootID":"BOOT_ID","containerRuntimeVersion":"containerd://2.3.9","kernelVersion":"7.3.10-talos","kubeProxyVersion":"","kubeletVersion":"v1.38.0","machineID":"MACHINE_ID","operatingSystem":"linux","osImage":"Talos (v1.15.0)","runningInUserNamespace":false,"systemUUID":"SYSTEM_UUID"}
+--- hardware recorded on the Ubuntu install of this server ---
+Linux bench-metal-seq 6.8.0-146-generic #146-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep  3 16:12:30 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                                  32
+Model name:                              Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.60GHz
+BIOS Model name:                               Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.60GHz  CPU @ 2.6GHz
+Thread(s) per core:                      2
+Socket(s):                               2
+CPU(s) scaling MHz:                      42%
+NUMA node0 CPU(s):                       0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30
+               total        used        free      shared  buff/cache   available
+Mem:           251Gi       2.0Gi       250Gi       4.8Mi       417Mi       249Gi
+NAME MODEL              SIZE ROTA TRAN
+sda  WDC PC SA530 SDA 953.9G    0 sata
+sdb  WDC PC SA530 SDA 953.9G    0 sata
+schedutil

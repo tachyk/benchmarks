@@ -1,0 +1,9 @@
+{
+  "stack": "kubekey",
+  "category": "production",
+  "distro_version": "KubeKey  (KubeSphere)",
+  "requested_k8s_version": "v1.37.0",
+  "datastore": "etcd (KubeKey default)",
+  "cni": "Calico (KubeKey default)",
+  "api_port": 6443
+}

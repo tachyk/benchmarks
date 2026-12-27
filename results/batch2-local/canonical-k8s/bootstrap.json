@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 73.698,
+  "nodes_ready_s": 77.898,
+  "note": "k8s bootstrap + k8s status --wait-ready"
+}

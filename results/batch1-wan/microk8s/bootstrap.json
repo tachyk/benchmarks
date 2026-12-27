@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 15.566,
+  "nodes_ready_s": 17.957,
+  "note": "microk8s start + status --wait-ready"
+}

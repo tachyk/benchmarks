@@ -1,0 +1,90 @@
+{
+  "stack": "k3s",
+  "server": "https://SERVER_PUBLIC_IP:6443",
+  "worker_node": "bench-metal-seq",
+  "started_at": "2026-12-26T18:30:25Z",
+  "api_read_c16": {
+    "count": 419,
+    "errors": 1403,
+    "duration_s": 10.085,
+    "ops_per_s": 41.55,
+    "min_ms": 84.265,
+    "mean_ms": 89.209,
+    "p50_ms": 87.086,
+    "p95_ms": 107.257,
+    "p99_ms": 119.577,
+    "max_ms": 119.741
+  },
+  "api_read_c64": {
+    "count": 0,
+    "errors": 6727,
+    "duration_s": 10.08,
+    "ops_per_s": 0,
+    "min_ms": 0,
+    "mean_ms": 0,
+    "p50_ms": 0,
+    "p95_ms": 0,
+    "p99_ms": 0,
+    "max_ms": 0
+  },
+  "api_list_200_c16": {
+    "count": 1806,
+    "errors": 0,
+    "duration_s": 10.078,
+    "ops_per_s": 179.2,
+    "min_ms": 84.22,
+    "mean_ms": 88.247,
+    "p50_ms": 87.218,
+    "p95_ms": 94.062,
+    "p99_ms": 110.765,
+    "max_ms": 128.868
+  },
+  "api_write_c16": {
+    "count": 0,
+    "errors": 1129,
+    "duration_s": 10.224,
+    "ops_per_s": 0,
+    "min_ms": 0,
+    "mean_ms": 0,
+    "p50_ms": 0,
+    "p95_ms": 0,
+    "p99_ms": 0,
+    "max_ms": 0
+  },
+  "api_write_c64": {
+    "count": 0,
+    "errors": 4334,
+    "duration_s": 10.231,
+    "ops_per_s": 0,
+    "min_ms": 0,
+    "mean_ms": 0,
+    "p50_ms": 0,
+    "p95_ms": 0,
+    "p99_ms": 0,
+    "max_ms": 0
+  },
+  "watch_fanout": {
+    "watchers": 50,
+    "updates": 500,
+    "expected_events": 25000,
+    "delivered_events": 0,
+    "errors": 500,
+    "duration_s": 58.552,
+    "events_per_s": 0,
+    "min_ms": 0,
+    "mean_ms": 0,
+    "p50_ms": 0,
+    "p95_ms": 0,
+    "p99_ms": 0,
+    "max_ms": 0
+  },
+  "pod_burst": {
+    "target_pods": 80,
+    "all_scheduled_s": 0,
+    "all_ready_s": 0,
+    "pods_per_s": 0,
+    "scale_down_s": 0,
+    "final_ready_observed": 0,
+    "error": "create deployment failed: code=404 err=\u003cnil\u003e body={\"kind\":\"Status\",\"apiVersion\":\"v1\",\"metadata\":{},\"status\":\"Failure\",\"message\":\"namespaces \\\"bench-pods\\\" not found\",\"reason\":\"NotFound\",\"details\":{\"name\":\"bench-pods\",\"kind\":\"namespaces\"},\"code\":404}\n"
+  }
+}

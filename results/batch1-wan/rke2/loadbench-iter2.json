@@ -1,0 +1,89 @@
+{
+  "stack": "rke2",
+  "server": "https://SERVER_PUBLIC_IP:6443",
+  "worker_node": "bench-metal-seq",
+  "started_at": "2026-12-26T20:27:42Z",
+  "api_read_c16": {
+    "count": 1859,
+    "errors": 0,
+    "duration_s": 10.075,
+    "ops_per_s": 184.51,
+    "min_ms": 83.101,
+    "mean_ms": 85.936,
+    "p50_ms": 84.813,
+    "p95_ms": 94.285,
+    "p99_ms": 109.274,
+    "max_ms": 136.086
+  },
+  "api_read_c64": {
+    "count": 7263,
+    "errors": 0,
+    "duration_s": 10.051,
+    "ops_per_s": 722.62,
+    "min_ms": 82.964,
+    "mean_ms": 87.692,
+    "p50_ms": 85.475,
+    "p95_ms": 106.614,
+    "p99_ms": 129.023,
+    "max_ms": 161.419
+  },
+  "api_list_200_c16": {
+    "count": 1659,
+    "errors": 0,
+    "duration_s": 10.096,
+    "ops_per_s": 164.32,
+    "min_ms": 86.399,
+    "mean_ms": 96.348,
+    "p50_ms": 94.119,
+    "p95_ms": 111.296,
+    "p99_ms": 140.038,
+    "max_ms": 192.474
+  },
+  "api_write_c16": {
+    "count": 1184,
+    "errors": 0,
+    "duration_s": 10.272,
+    "ops_per_s": 115.27,
+    "min_ms": 88.117,
+    "mean_ms": 134.771,
+    "p50_ms": 135.816,
+    "p95_ms": 164.453,
+    "p99_ms": 180.088,
+    "max_ms": 203.455
+  },
+  "api_write_c64": {
+    "count": 4546,
+    "errors": 0,
+    "duration_s": 10.205,
+    "ops_per_s": 445.48,
+    "min_ms": 88.018,
+    "mean_ms": 139.82,
+    "p50_ms": 135.783,
+    "p95_ms": 180.667,
+    "p99_ms": 192.415,
+    "max_ms": 205.266
+  },
+  "watch_fanout": {
+    "watchers": 50,
+    "updates": 500,
+    "expected_events": 25000,
+    "delivered_events": 25000,
+    "errors": 0,
+    "duration_s": 52.378,
+    "events_per_s": 477.3,
+    "min_ms": 85.866,
+    "mean_ms": 105.4,
+    "p50_ms": 99.671,
+    "p95_ms": 134.842,
+    "p99_ms": 145.519,
+    "max_ms": 181.681
+  },
+  "pod_burst": {
+    "target_pods": 80,
+    "all_scheduled_s": 3.33,
+    "all_ready_s": 24.829,
+    "pods_per_s": 3.22,
+    "scale_down_s": 2.852,
+    "final_ready_observed": 80
+  }
+}

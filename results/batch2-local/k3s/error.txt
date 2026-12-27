@@ -1,0 +1,62 @@
+[2026-12-27T00:48:15+01:00] step=clusterloader2 exit_code=1
+--- last 60 lines of clusterloader2.log ---
+I1226 23:46:01.889194  176214 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:01.889234  176214 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:01.889274  176214 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:01.889317  176214 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+W1226 23:46:01.889438  176214 simple_test_executor.go:186] Got errors during step execution: [measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.866072731s expected: 5s]
+E1226 23:46:11.966897  176214 clusterloader.go:335] --------------------------------------------------------------------------------
+E1226 23:46:11.966941  176214 clusterloader.go:336] Test Finished
+E1226 23:46:11.966948  176214 clusterloader.go:337]   Test: config.yaml
+E1226 23:46:11.966955  176214 clusterloader.go:338]   Status: Fail
+E1226 23:46:11.966961  176214 clusterloader.go:340]   Errors: [measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.866072731s expected: 5s]
+E1226 23:46:11.966970  176214 clusterloader.go:342] --------------------------------------------------------------------------------
+
+JUnit report was created: /tmp/clusterloader2-k3s-903298/out/iter1/report/junit.xml
+F1226 23:46:26.984127  176214 clusterloader.go:518] 2 tests have failed!
+2026-12-26 23:46:27 UTC k3s: ClusterLoader2 iteration 2/3
+2026-12-26 23:47:12 UTC k3s: ClusterLoader2 iteration 2 failed (rc=1)
+I1226 23:46:47.548123  201971 phase_latency.go:168] PodStartupLatency: perc50: 5.423189ms, perc90: 13.40918ms, perc99: 44.218394ms
+I1226 23:46:47.548183  201971 phase_latency.go:168] PodStartupLatency: perc50: 5.435870675s, perc90: 6.605431599s, perc99: 7.214364561s
+I1226 23:46:47.548232  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+E1226 23:46:47.548252  201971 pod_startup_latency.go:290] StatelessPodStartupLatency: labelSelector(group = cl2-pod-startup): pod startup: too high latency 50th percentile: got 5.438997105s expected: 5s
+I1226 23:46:47.548410  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:47.548471  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:47.548525  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:47.548565  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:46:47.548609  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s; threshold 5s
+I1226 23:46:47.548663  201971 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+W1226 23:46:47.548785  201971 simple_test_executor.go:186] Got errors during step execution: [measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.438997105s expected: 5s]
+E1226 23:46:57.635872  201971 clusterloader.go:335] --------------------------------------------------------------------------------
+E1226 23:46:57.635931  201971 clusterloader.go:336] Test Finished
+E1226 23:46:57.635942  201971 clusterloader.go:337]   Test: config.yaml
+E1226 23:46:57.635953  201971 clusterloader.go:338]   Status: Fail
+E1226 23:46:57.635963  201971 clusterloader.go:340]   Errors: [measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.438997105s expected: 5s]
+E1226 23:46:57.636026  201971 clusterloader.go:342] --------------------------------------------------------------------------------
+
+JUnit report was created: /tmp/clusterloader2-k3s-903298/out/iter2/report/junit.xml
+F1226 23:47:12.654645  201971 clusterloader.go:518] 2 tests have failed!
+2026-12-26 23:47:12 UTC k3s: ClusterLoader2 iteration 3/3
+2026-12-26 23:47:58 UTC k3s: ClusterLoader2 iteration 3 failed (rc=1)
+I1226 23:47:33.205653  223448 phase_latency.go:168] PodStartupLatency: perc50: 5.917289221s, perc90: 6.459022935s, perc99: 6.766023908s
+I1226 23:47:33.205713  223448 phase_latency.go:168] PodStartupLatency: perc50: 5.923993898s, perc90: 6.462841452s, perc99: 6.773103337s; threshold 5s
+I1226 23:47:33.205772  223448 phase_latency.go:168] PodStartupLatency: perc50: 5.923993898s, perc90: 6.462841452s, perc99: 6.773103337s
+E1226 23:47:33.205791  223448 pod_startup_latency.go:290] StatelessPodStartupLatency: labelSelector(group = cl2-pod-startup): pod startup: too high latency 50th percentile: got 5.923993898s expected: 5s
+I1226 23:47:33.205951  223448 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:47:33.206029  223448 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s; threshold 5s
+I1226 23:47:33.206090  223448 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:47:33.206140  223448 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:47:33.206181  223448 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+I1226 23:47:33.206221  223448 phase_latency.go:168] PodStartupLatency: perc50: 0s, perc90: 0s, perc99: 0s
+W1226 23:47:33.206359  223448 simple_test_executor.go:186] Got errors during step execution: [measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.923993898s expected: 5s]
+E1226 23:47:43.245511  223448 clusterloader.go:335] --------------------------------------------------------------------------------
+E1226 23:47:43.245566  223448 clusterloader.go:336] Test Finished
+E1226 23:47:43.245577  223448 clusterloader.go:337]   Test: config.yaml
+E1226 23:47:43.245588  223448 clusterloader.go:338]   Status: Fail
+E1226 23:47:43.245598  223448 clusterloader.go:340]   Errors: [measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.923993898s expected: 5s]
+E1226 23:47:43.245611  223448 clusterloader.go:342] --------------------------------------------------------------------------------
+
+JUnit report was created: /tmp/clusterloader2-k3s-903298/out/iter3/report/junit.xml
+F1226 23:47:58.265173  223448 clusterloader.go:518] 2 tests have failed!
+2026-12-26 23:47:58 UTC k3s: ClusterLoader2 summary written to /tmp/clusterloader2-k3s-903298/out/clusterloader2-summary.json
+2026-12-27 00:47:58 CET k3s: fetching results from SERVER_PUBLIC_IP

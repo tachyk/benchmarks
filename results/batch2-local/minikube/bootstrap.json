@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 103.133,
+  "nodes_ready_s": 106.917,
+  "note": "minikube start --driver=docker --wait=all"
+}

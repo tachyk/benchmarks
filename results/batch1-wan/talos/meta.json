@@ -1,0 +1,9 @@
+{
+  "stack": "talos",
+  "distro_version": "Talos Linux v1.15.0",
+  "datastore": "etcd (encrypted, local disk)",
+  "cni": "Flannel (Talos default)",
+  "api_port": 6443,
+  "install_disk": "/dev/sda",
+  "install_method": "Scaleway rescue boot + dd of metal-amd64.raw.zst"
+}

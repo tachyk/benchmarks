@@ -1,0 +1,8 @@
+{
+  "stack": "kubeadm",
+  "distro_version": "Vanilla Kubernetes v1.38.0 (kubeadm)",
+  "containerd": "containerd github.com/containerd/containerd/v2 2.2.1 ",
+  "datastore": "etcd (static pod, local disk)",
+  "cni": "Flannel (latest)",
+  "api_port": 6443
+}

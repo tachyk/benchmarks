@@ -1,0 +1,7 @@
+{
+  "stack": "kubeone",
+  "distro_version": "Kubermatic KubeOne 1.15.2",
+  "datastore": "etcd (kubeadm static pod, local disk)",
+  "cni": "Canal (Calico + Flannel, KubeOne default)",
+  "api_port": 6443
+}

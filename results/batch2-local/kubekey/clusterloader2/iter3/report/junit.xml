@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <testsuite name="ClusterLoaderV2" tests="0" failures="2" errors="0" time="20.256">
+      <testcase name="cl2-single-node-pod-startup overall (config.yaml)" classname="ClusterLoaderV2" time="20.250826666">
+          <failure type="Failure">:0&#xA;[measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.158079325s expected: 5s]&#xA;:0</failure>
+      </testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 01] Starting measurements [00] - PodStartupLatency" classname="ClusterLoaderV2" time="0.120378436"></testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 01] Starting measurements [01] - SchedulingThroughput" classname="ClusterLoaderV2" time="0.07006142"></testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 02] Creating pods" classname="ClusterLoaderV2" time="0.021648382"></testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 03] Waiting for pods to be running [00] - WaitForRunningPods" classname="ClusterLoaderV2" time="10.053903373"></testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 04] Collecting measurements [00] - PodStartupLatency" classname="ClusterLoaderV2" time="0.004079722">
+          <failure type="Failure">:0&#xA;[measurement call PodStartupLatency - PodStartupLatency error: pod startup: too high latency 50th percentile: got 5.158079325s expected: 5s]&#xA;:0</failure>
+      </testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 04] Collecting measurements [01] - SchedulingThroughput" classname="ClusterLoaderV2" time="0.002749092"></testcase>
+      <testcase name="cl2-single-node-pod-startup: [step: 05] Deleting pods" classname="ClusterLoaderV2" time="0.02178111"></testcase>
+  </testsuite>

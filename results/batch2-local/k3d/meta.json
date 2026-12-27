@@ -1,0 +1,8 @@
+{
+  "stack": "k3d",
+  "category": "dev",
+  "distro_version": "k3d version v5.9.0 k3s version v1.35.5-k3s1 (default) ",
+  "datastore": "SQLite (embedded via Kine in k3s container)",
+  "cni": "Flannel (k3s embedded default)",
+  "api_port": 6443
+}

@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 19.314,
+  "nodes_ready_s": 35.689,
+  "note": "includes Flannel apply and control-plane untaint"
+}

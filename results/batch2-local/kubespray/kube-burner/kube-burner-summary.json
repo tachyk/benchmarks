@@ -1,0 +1,332 @@
+{
+  "tool": "kube-burner",
+  "kubeBurnerVersion": "2.9.0",
+  "stack": "kubespray",
+  "mode": "local",
+  "workloads": {
+    "node-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 21.46,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "PodScheduled": {
+              "P50": 0,
+              "P95": 0,
+              "P99": 0,
+              "avg": 0,
+              "max": 0
+            },
+            "ContainersReady": {
+              "P50": 5000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 5587,
+              "max": 9000
+            },
+            "Initialized": {
+              "P50": 0,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 387,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 5000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 5587,
+              "max": 9000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 5000,
+              "P95": 9000,
+              "P99": 9000,
+              "avg": 5400,
+              "max": 9000
+            },
+            "ContainersStarted": {
+              "P50": 5739,
+              "P95": 9423,
+              "P99": 9714,
+              "avg": 6104,
+              "max": 9765
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 10,
+              "elapsedSecondsPrecise": 10.363,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-node-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 24.54,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "PodScheduled": {
+              "P50": 0,
+              "P95": 0,
+              "P99": 0,
+              "avg": 0,
+              "max": 0
+            },
+            "ContainersReady": {
+              "P50": 8000,
+              "P95": 12000,
+              "P99": 12000,
+              "avg": 8000,
+              "max": 12000
+            },
+            "Initialized": {
+              "P50": 0,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 175,
+              "max": 1000
+            },
+            "Ready": {
+              "P50": 8000,
+              "P95": 12000,
+              "P99": 12000,
+              "avg": 8000,
+              "max": 12000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 8000,
+              "P95": 11000,
+              "P99": 12000,
+              "avg": 7775,
+              "max": 12000
+            },
+            "ContainersStarted": {
+              "P50": 8400,
+              "P95": 12170,
+              "P99": 12561,
+              "avg": 8478,
+              "max": 12582
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 13,
+              "elapsedSecondsPrecise": 13.412,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-node-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 23.5,
+          "podLatencySamples": 80,
+          "podLatencyQuantilesMs": {
+            "Ready": {
+              "P50": 8000,
+              "P95": 12000,
+              "P99": 12000,
+              "avg": 7850,
+              "max": 12000
+            },
+            "PodReadyToStartContainers": {
+              "P50": 8000,
+              "P95": 11000,
+              "P99": 12000,
+              "avg": 7662,
+              "max": 12000
+            },
+            "ContainersStarted": {
+              "P50": 8274,
+              "P95": 12146,
+              "P99": 12420,
+              "avg": 8360,
+              "max": 12479
+            },
+            "PodScheduled": {
+              "P50": 0,
+              "P95": 0,
+              "P99": 0,
+              "avg": 0,
+              "max": 0
+            },
+            "ContainersReady": {
+              "P50": 8000,
+              "P95": 12000,
+              "P99": 12000,
+              "avg": 7850,
+              "max": 12000
+            },
+            "Initialized": {
+              "P50": 1000,
+              "P95": 1000,
+              "P99": 1000,
+              "avg": 1000,
+              "max": 1000
+            }
+          },
+          "jobs": [
+            {
+              "job": "node-density",
+              "jobType": "create",
+              "elapsedSeconds": 12,
+              "elapsedSecondsPrecise": 12.392,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-node-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {
+          "PodScheduled": {
+            "P50": 0,
+            "P95": 0,
+            "P99": 0,
+            "avg": 0,
+            "max": 0
+          },
+          "Initialized": {
+            "P50": 0,
+            "P95": 1000,
+            "P99": 1000,
+            "avg": 387,
+            "max": 1000
+          },
+          "ContainersReady": {
+            "P50": 8000,
+            "P95": 12000,
+            "P99": 12000,
+            "avg": 7850,
+            "max": 12000
+          },
+          "Ready": {
+            "P50": 8000,
+            "P95": 12000,
+            "P99": 12000,
+            "avg": 7850,
+            "max": 12000
+          }
+        },
+        "jobElapsedSeconds": {
+          "node-density": 12.39
+        },
+        "wallSeconds": 23.5
+      },
+      "failedIterations": 0
+    },
+    "api-density": {
+      "iterations": [
+        {
+          "iteration": 1,
+          "exitCode": 0,
+          "wallSeconds": 13.05,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 0.919,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-api-density-1"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.43,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-api-density-1"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 2,
+          "exitCode": 0,
+          "wallSeconds": 9.3,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.449,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-api-density-2"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.376,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-api-density-2"
+            }
+          ],
+          "errors": []
+        },
+        {
+          "iteration": 3,
+          "exitCode": 0,
+          "wallSeconds": 10.91,
+          "podLatencySamples": 0,
+          "podLatencyQuantilesMs": {},
+          "jobs": [
+            {
+              "job": "api-density",
+              "jobType": "create",
+              "elapsedSeconds": 1,
+              "elapsedSecondsPrecise": 0.868,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-api-density-3"
+            },
+            {
+              "job": "api-density-delete",
+              "jobType": "delete",
+              "elapsedSeconds": 0,
+              "elapsedSecondsPrecise": 0.413,
+              "passed": true,
+              "executionErrors": null,
+              "uuid": "kubespray-api-density-3"
+            }
+          ],
+          "errors": []
+        }
+      ],
+      "median": {
+        "podLatencyMs": {},
+        "jobElapsedSeconds": {
+          "api-density": 0.87,
+          "api-density-delete": 0.41
+        },
+        "wallSeconds": 10.91
+      },
+      "failedIterations": 0
+    }
+  }
+}
