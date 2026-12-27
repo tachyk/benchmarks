@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: node-density-{{.Iteration}}
+  labels:
+    app: kb-node-density
+spec:
+  terminationGracePeriodSeconds: 0
+  containers:
+    - name: pause
+      image: {{.containerImage}}
+      imagePullPolicy: IfNotPresent

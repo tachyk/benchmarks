@@ -1,0 +1,10 @@
+kube-burner 2.9.0
+release: https://github.com/kube-burner/kube-burner/releases/tag/v2.9.0
+asset: kube-burner-V2.9.0-linux-x86_64.tar.gz
+asset sha256: 55064eedf80acaf4a39c4e46eadde5307fdf5dbf85242aefe4ea1e7a3bc68176 (matches kube-burner-checksums.txt)
+binary sha256: 8e5fb763b76ec7f5d757e1a400ec65a2fe7357fee7ee99b47318f6f6bb80539c
+Version: 2.9.0
+Git Commit: f2120803c49a00300766e5e1409cdb0005150e3d
+Build Date: 2026-12-03T12:59:36Z
+Go Version: go1.25.14
+OS/Arch: linux amd64

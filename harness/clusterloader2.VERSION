@@ -1,0 +1,6 @@
+clusterloader2 built from https://github.com/kubernetes/perf-tests
+commit: ab827c4dd4b2d39cd0686e16b1332227b23ea855
+commit date: 2026-12-18T13:37:46Z
+go: go version go1.27.3 linux/amd64
+build: cd clusterloader2 && CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -o clusterloader2 ./cmd
+binary sha256: d3d58d8a73e8a1a3833b35ca894f1779ea55344298ab6672d56468c7ddfcfc60

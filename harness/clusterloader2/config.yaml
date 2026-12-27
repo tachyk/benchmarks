@@ -1,0 +1,87 @@
+# ClusterLoader2 single-node pod startup test.
+#
+# Creates 80 registry.k8s.io/pause:3.10 pods from one Deployment in one
+# namespace, waits until they are running, and gathers the official
+# PodStartupLatency and SchedulingThroughput measurements. Both
+# measurements read pod state through the API and do not need Prometheus,
+# so the test runs with --provider=skeleton and
+# --enable-prometheus-server=false on any distribution.
+#
+# The pause image is pulled with IfNotPresent; run-clusterloader2.sh
+# pre-pulls it before the first iteration so image pull time is excluded.
+
+{{$POD_COUNT := DefaultParam .POD_COUNT 80}}
+{{$POD_QPS := DefaultParam .POD_QPS 50}}
+{{$CONTAINER_IMAGE := DefaultParam .CONTAINER_IMAGE (Concat .ImageRegistry "/pause:3.10")}}
+{{$OPERATION_TIMEOUT := DefaultParam .OPERATION_TIMEOUT "10m"}}
+
+name: cl2-single-node-pod-startup
+namespace:
+  number: 1
+  prefix: cl2-pod-startup
+deleteAutomanagedNamespaces: true
+tuningSets:
+- name: UniformQPS
+  qpsLoad:
+    qps: {{$POD_QPS}}
+steps:
+- name: Starting measurements
+  measurements:
+  - Identifier: PodStartupLatency
+    Method: PodStartupLatency
+    Params:
+      action: start
+      labelSelector: group = cl2-pod-startup
+  - Identifier: SchedulingThroughput
+    Method: SchedulingThroughput
+    Params:
+      action: start
+      labelSelector: group = cl2-pod-startup
+      measurmentInterval: 1s
+- name: Creating pods
+  phases:
+  - namespaceRange:
+      min: 1
+      max: 1
+    replicasPerNamespace: 1
+    tuningSet: UniformQPS
+    objectBundle:
+    - basename: cl2-pod-startup
+      objectTemplatePath: deployment.yaml
+      templateFillMap:
+        Replicas: {{$POD_COUNT}}
+        Group: cl2-pod-startup
+        Image: {{$CONTAINER_IMAGE}}
+- name: Waiting for pods to be running
+  measurements:
+  - Identifier: WaitForRunningPods
+    Method: WaitForRunningPods
+    Params:
+      action: gather
+      timeout: {{$OPERATION_TIMEOUT}}
+      desiredPodCount: {{$POD_COUNT}}
+      labelSelector: group = cl2-pod-startup
+- name: Collecting measurements
+  measurements:
+  - Identifier: PodStartupLatency
+    Method: PodStartupLatency
+    Params:
+      action: gather
+  - Identifier: SchedulingThroughput
+    Method: SchedulingThroughput
+    Params:
+      action: gather
+- name: Deleting pods
+  phases:
+  - namespaceRange:
+      min: 1
+      max: 1
+    replicasPerNamespace: 0
+    tuningSet: UniformQPS
+    objectBundle:
+    - basename: cl2-pod-startup
+      objectTemplatePath: deployment.yaml
+      templateFillMap:
+        Replicas: 0
+        Group: cl2-pod-startup
+        Image: {{$CONTAINER_IMAGE}}

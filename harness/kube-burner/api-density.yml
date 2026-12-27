@@ -1,0 +1,55 @@
+---
+# kube-burner 2.9.0 api-density workload for a single-node cluster.
+#
+# Creates one ConfigMap, one Secret and one Service in each of 50 namespaces
+# (namespacedIterations: true, so 150 objects in total), then deletes those
+# objects by label and finally removes the namespaces (global gc). No pods
+# are created, so the result reflects control-plane and datastore throughput
+# and latency only. Job elapsed time and pass/fail state are recorded in the
+# jobSummary documents written by the local JSON indexer.
+metricsEndpoints:
+  - indexer:
+      type: local
+      metricsDirectory: collected-metrics
+
+global:
+  gc: true
+
+jobs:
+  - name: api-density
+    jobType: create
+    namespace: kb-api-density
+    jobIterations: 50
+    qps: 100
+    burst: 200
+    namespacedIterations: true
+    podWait: false
+    waitWhenFinished: true
+    preLoadImages: false
+    cleanup: true
+    objects:
+      - objectTemplate: templates/configmap.yml
+        replicas: 1
+      - objectTemplate: templates/secret.yml
+        replicas: 1
+      - objectTemplate: templates/service.yml
+        replicas: 1
+
+  - name: api-density-delete
+    jobType: delete
+    qps: 100
+    burst: 200
+    waitForDeletion: true
+    objects:
+      - kind: Service
+        apiVersion: v1
+        labelSelector:
+          kube-burner.io/job: api-density
+      - kind: ConfigMap
+        apiVersion: v1
+        labelSelector:
+          kube-burner.io/job: api-density
+      - kind: Secret
+        apiVersion: v1
+        labelSelector:
+          kube-burner.io/job: api-density

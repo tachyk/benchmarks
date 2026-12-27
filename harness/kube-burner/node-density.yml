@@ -1,0 +1,39 @@
+---
+# kube-burner 2.9.0 node-density burst for a single-node cluster.
+#
+# Creates 80 registry.k8s.io/pause:3.10 pods in one namespace
+# (namespacedIterations: false), waits until they are ready, records the
+# official podLatency measurement and removes the namespace afterwards.
+#
+# metricsEndpoints holds a local JSON indexer and no Prometheus endpoint, so
+# the run works on any distribution without a monitoring stack. An empty
+# metricsEndpoints list would disable indexing entirely and no
+# podLatencyQuantilesMeasurement or jobSummary file would be written.
+metricsEndpoints:
+  - indexer:
+      type: local
+      metricsDirectory: collected-metrics
+
+global:
+  gc: true
+  measurements:
+    - name: podLatency
+
+jobs:
+  - name: node-density
+    jobType: create
+    namespace: kb-node-density
+    jobIterations: 80
+    qps: 50
+    burst: 100
+    namespacedIterations: false
+    podWait: false
+    waitWhenFinished: true
+    maxWaitTimeout: 10m
+    preLoadImages: false
+    cleanup: true
+    objects:
+      - objectTemplate: templates/pod.yml
+        replicas: 1
+        inputVars:
+          containerImage: registry.k8s.io/pause:3.10

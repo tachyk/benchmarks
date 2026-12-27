@@ -1,0 +1,7 @@
+config.env
+state/
+results/
+ssh/
+vendor/*
+!vendor/README.md
+*.kubeconfig
