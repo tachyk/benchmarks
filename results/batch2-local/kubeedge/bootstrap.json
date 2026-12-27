@@ -1,0 +1,5 @@
+{
+  "api_healthy_s": 15.934,
+  "nodes_ready_s": 44.662,
+  "note": "kubeadm + cloudcore + co-located edgecore (00-edge-bench-metal-ke)"
+}

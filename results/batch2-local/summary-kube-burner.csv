@@ -1,0 +1,10 @@
+Stack,PodScheduled P50 ms,PodScheduled P99 ms,Ready P50 ms,Ready P99 ms,node-density job elapsed s,node-density failed iterations,api-density create s,api-density delete s,api-density failed iterations
+tachyk,,,,,3.31,0,0.1,0.08,0
+k3s,776,1302,8000,9000,12.48,0,1.69,1.79,0
+canonical-k8s,679,702,46000,60000,60.4,0,0.76,0.38,0
+k3d,1272,1618,9000,10000,12.98,0,1.85,2.5,0
+kind,0,0,9000,10000,12.41,0,1.02,0.4,0
+kubekey,0,0,8000,12000,12.45,0,0.55,0.35,0
+kubespray,0,0,8000,12000,12.39,0,0.87,0.41,0
+minikube,0,0,8000,9000,10.46,0,0.95,0.31,0
+kubeedge,0,0,66000,67000,135.42,0,1.04,0.32,0

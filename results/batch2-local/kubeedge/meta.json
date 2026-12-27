@@ -1,0 +1,8 @@
+{
+  "stack": "kubeedge",
+  "category": "edge",
+  "distro_version": "KubeEdge version: version.Info{Major:\"1\", Minor:\"23\", GitVersion:\"v1.23.1\", GitCommit:\"1a7ee88d3c61dc781cc9c9053066ab3d38519dd5\", GitTreeState:\"clean\", BuildDate:\"2026-07-15T14:05:20Z\", GoVersion:\"go1.23.12\", Compiler:\"gc\", Platform:\"linux/amd64\"}",
+  "datastore": "etcd (kubeadm control plane) + SQLite (edgecore metamgr)",
+  "cni": "Flannel (host CNI)",
+  "api_port": 6443
+}
